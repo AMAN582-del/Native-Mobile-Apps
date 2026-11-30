@@ -81,8 +81,8 @@ class ClockReminderWorker(
     }
 
     companion object {
-        /** Set to 0.0 while testing, then back to 8.0. */
-        const val REMINDER_AFTER_HOURS = 0.0
+        /** Hours clocked in before the reminder is sent. */
+        const val REMINDER_AFTER_HOURS = 8.0
 
         private const val CHANNEL_ID = "clock_reminders"
         private const val NOTIFICATION_ID = 1
