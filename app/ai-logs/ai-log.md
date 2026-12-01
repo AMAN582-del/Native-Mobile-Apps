@@ -17,3 +17,8 @@
 ## Error 4: steps given out of order
 - AI sent the navigation code before the History files existed, causing red errors in MainActivity.
 - Fix: created the History files first, then synced Gradle.
+
+## Error 5: outdated build setting name (R8)
+- AI told me to search `isMinifyEnabled` in app/build.gradle.kts to check whether R8 was on, and suggested it was probably "not enabled".
+- Result: the search found nothing. With AGP 9 the setting is `optimization { enable = true }`, which was already set in my release build type.
+- Fix: I pasted the file; the AI re-read it and corrected the security review to say R8 is enabled for release builds.
